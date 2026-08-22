@@ -1,0 +1,460 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-black text-white">
+  <header>
+  </header>
+
+  <!-- Navigation BAR -->
+  <nav
+    class="sticky top-0 z-50 bg-gray-800/50 after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-white/10">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+      <div class="relative flex h-16 items-center justify-between">
+
+        <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:hidden">
+          <!-- Mobile menu button-->
+          <button type="button" command="--toggle" commandfor="mobile-menu"
+            class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+            <span class="absolute -inset-0.5"></span>
+            <span class="sr-only">Open main menu</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+              aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+              <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+              aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+              <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- design navbar -->
+        <div class="flex flex-1 items-center justify-between">
+          <div class="flex shrink-0 items-center">
+            <h5 class="text-lg font-semibold">Christopher</h5>
+          </div>
+          <div class="absolute left-1/2 hidden -translate-x-1/2 sm:block">
+            <div class="hidden sm:flex items-center gap-6">
+              <a href="#home" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Home</a>
+              <a href="#about" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+              <a href="#projects" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
+              <a href="#education" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Education</a>
+            </div>
+          </div>
+        </div>
+        <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+
+        </div>
+      </div>
+    </div>
+
+    <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+      <div class="space-y-1 px-2 pt-2 pb-3">
+        <a href="#home" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Home</a>
+        <a href="#about" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+        <a href="#projects" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="#education" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Education</a>
+      </div>
+    </el-disclosure>
+
+  </nav>
+
+  <!-- HOME -->
+  <main>
+    <section id="home" class="relative overflow-hidden">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24 grid sm:grid-cols-2 gap-12 items-center">
+
+        <!-- Left: text -->
+        <div class="text-center sm:text-left">
+          <h1 class="text-3xl sm:text-5xl font-bold mb-3">
+            Hi, It's <span class="text-blue-500">Christopher S. Dignos</span>
+          </h1>
+          <p class="text-xl sm:text-2xl font-medium text-gray-300 mb-6">
+            I'm a <span class="text-blue-500">Full-Stack Web Developer</span>
+          </p>
+          <p class="max-w-md mx-auto sm:mx-0 text-gray-400 mb-8">
+            BSIS student at Cebu Technological University and aspiring Web Developer. Experienced with Java, Python,
+            React, Tailwind CSS, Laravel, and Supabase. Passionate about building modern web applications, solving
+            problems, and continuously learning new technologies.
+          </p>
+
+          <!-- socials -->
+          <div class="flex items-center justify-center sm:justify-start gap-4 mb-8">
+            <a href="https://github.com/BAN-47" aria-label="GitHub" target="_blank"
+              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-400 hover:bg-blue-500 hover:text-black transition-colors">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                <path
+                  d="M12 .5C5.73.5.98 5.24.98 11.5c0 4.86 3.15 8.98 7.52 10.43.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.06.67-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.4 0-1.2.43-2.17 1.13-2.94-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.12a10.5 10.5 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.52.22 2.64.11 2.92.7.77 1.13 1.74 1.13 2.94 0 4.2-2.56 5.12-5.01 5.39.39.34.74 1.02.74 2.05 0 1.48-.01 2.67-.01 3.03 0 .29.2.64.76.53 4.36-1.46 7.51-5.58 7.51-10.43C23.02 5.24 18.27.5 12 .5Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/dignos-christopher-5896562aa/" aria-label="LinkedIn" target="_blank"
+              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-400 hover:bg-blue-500 hover:text-black transition-colors">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                <path
+                  d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8.5h4V23h-4V8.5ZM8.5 8.5h3.83v1.98h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.72c0-1.6-.03-3.66-2.23-3.66-2.24 0-2.58 1.75-2.58 3.55V23h-4V8.5Z" />
+              </svg>
+            </a>
+            <a href="https://facebook.com/christopher.dignos.16" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-400 hover:bg-blue-500 hover:text-black transition-colors">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                <path
+                  d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.25-1.5 1.6-1.5h1.7V3.4C16.5 3.3 15.6 3.2 14.6 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.3H7.8v3.2h2.6v8h3.1Z" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap justify-center sm:justify-start gap-4">
+            <a href="mailto:christopherdignos90@gmail.com"
+              class="rounded-full bg-blue-500 px-6 py-3 text-sm font-semibold text-black hover:bg-blue-400 transition-colors">christopherdignos90@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Right: glowing photo -->
+        <div class="group relative mx-auto size-72 sm:size-96">
+          <div
+            class="absolute -inset-8 rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.7)_0%,rgba(59,130,246,0.35)_50%,transparent_75%)] opacity-70 blur-md transition-all duration-500 group-hover:opacity-100 group-hover:blur-xl group-hover:-inset-20">
+          </div>
+          <img src="./images/Dignos.png" alt="Christopher"
+            class="relative size-full rounded-full object-cover border-4 border-blue-500/40 transition-transform duration-500 group-hover:scale-105" />
+        </div>
+
+      </div>
+    </section>
+
+
+<!-- ABOUT -->
+<section id="about" class="border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24 grid sm:grid-cols-2 gap-12 items-center">
+
+    <!-- Left: photo with same glow treatment as hero -->
+    <div class="group relative mx-auto size-64 sm:size-80 order-1 sm:order-none">
+      <div
+        class="absolute -inset-6 rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.7)_0%,rgba(59,130,246,0.35)_50%,transparent_75%)] opacity-60 blur-md transition-all duration-500 group-hover:opacity-90 group-hover:blur-lg group-hover:-inset-12">
+      </div>
+      <img src="./images/Dignos.png" alt="Christopher"
+        class="relative size-full rounded-full object-cover border-4 border-blue-500/40 transition-transform duration-500 group-hover:scale-105" />
+    </div>
+
+    <!-- Right: bio -->
+    <div class="text-center sm:text-left">
+      <p class="text-blue-500 font-mono text-sm mb-2">01 / about</p>
+      <h2 class="text-2xl sm:text-3xl font-bold mb-6">About <span class="text-blue-500">Me</span></h2>
+
+      <p class="text-gray-400 leading-relaxed mb-4">
+        I’ve always been interested in computers. During high school, 
+        I enjoyed fixing computers and helping others troubleshoot technical problems. That 
+        curiosity eventually led me to pursue the software side of technology in college
+      </p>
+      <p class="text-gray-400 leading-relaxed mb-8">
+        I’m currently a BSIS student at Cebu Technological University, 
+        where I’ve developed experience in both frontend and backend development using Java, JavaScript, PHP, and Python. Through 
+        academic projects and real-world experiences, I’ve worked on systems such as a medicalclinic management system 
+        and a web-based faculty scheduling system, giving me the opportunity to understand and solve practical client needs.
+      </p>
+      <p class="text-gray-400 leading-relaxed mb-8">
+        I’m still at the early stage of my career, but I’m passionate about technology, 
+        problem-solving, and continuous learning. I’m eager to explore new technologies, 
+        improve my skills, and grow as a developer while creating useful and reliable software.
+      </p>
+
+      <a href="mailto:christopherdignos90@gmail.com"
+        class="inline-block rounded-full bg-blue-500 px-6 py-3 text-sm font-semibold text-black hover:bg-blue-400 transition-colors">Hire Me</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="border-t border-white/5 bg-white/[0.02]">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
+    <p class="text-blue-500 font-mono text-sm mb-2 text-center sm:text-left">02 / skills</p>
+    <h2 class="text-2xl sm:text-3xl font-bold mb-12 text-center sm:text-left">My <span class="text-blue-500">Tech Stack</span></h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <!-- Languages -->
+      <div class="rounded-2xl border border-cyan-500/20 bg-cyan-500/[0.04] p-6">
+        <h3 class="text-cyan-400 font-semibold tracking-wide mb-4">LANGUAGES</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Java</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Python</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">PHP</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">C</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">JavaScript</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">OOP</span>
+        </div>
+      </div>
+
+      <!-- Frontend -->
+      <div class="rounded-2xl border border-emerald-500/20 bg-emerald-500/[0.04] p-6">
+        <h3 class="text-emerald-400 font-semibold tracking-wide mb-4">FRONTEND</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">HTML</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">CSS</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Bootstrap 5</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">React Native</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Tailwind CSS</span>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="rounded-2xl border border-blue-500/20 bg-blue-500/[0.04] p-6">
+        <h3 class="text-blue-400 font-semibold tracking-wide mb-4">BACKEND</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Laravel</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Python (Flask)</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">PHP</span>
+        </div>
+      </div>
+
+      <!-- Database -->
+      <div class="rounded-2xl border border-purple-500/20 bg-purple-500/[0.04] p-6">
+        <h3 class="text-purple-400 font-semibold tracking-wide mb-4">DATABASE</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">MySQL</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Supabase (PostgreSQL)</span>
+        </div>
+      </div>
+
+      <!-- Tools & APIs -->
+      <div class="rounded-2xl border border-amber-500/20 bg-amber-500/[0.04] p-6">
+        <h3 class="text-amber-400 font-semibold tracking-wide mb-4">TOOLS &amp; APIs</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">REST APIs</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Git</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Node.js</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Postman</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">VS Code</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Eclipse</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">PyCharm</span>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="rounded-2xl border border-pink-500/20 bg-pink-500/[0.04] p-6">
+        <h3 class="text-pink-400 font-semibold tracking-wide mb-4">SOFT SKILLS</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Communication</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Teamwork</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Problem Solving</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Time Management</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Active Listening</span>
+          <span class="text-sm text-gray-200 bg-white/5 rounded-lg px-3 py-1.5">Critical Thinking</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS TIMELINE -->
+<section id="projects" class="border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
+    <p class="text-blue-500 font-mono text-sm mb-2 text-center">03 / projects</p>
+    <h2 class="text-2xl sm:text-3xl font-bold mb-16 text-center">My <span class="text-blue-500">Projects</span></h2>
+
+    <div class="relative">
+      <!-- center line (desktop only) -->
+      <div class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-blue-500/30"></div>
+      <!-- left line (mobile only) -->
+      <div class="sm:hidden absolute left-4 top-0 bottom-0 w-px bg-blue-500/30"></div>
+
+      <div class="space-y-10 sm:space-y-16">
+
+        <!-- Skedyul -->
+        <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
+          <div class="hidden sm:block"></div>
+          <div class="pl-10 sm:pl-0">
+            <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <div class="rounded-xl border border-blue-500/20 bg-white/[0.03] p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h3 class="text-blue-400 font-semibold">Backend Developer</h3>
+                <span class="text-xs text-gray-500">Present</span>
+              </div>
+              <p class="text-gray-300 text-sm mb-3">Skedyul — Cebu Technological University (Capstone)</p>
+              <ul class="text-sm text-gray-400 space-y-1.5 mb-4 list-disc list-inside">
+                <li>Built a web-based faculty scheduling and plotting system as a capstone project.</li>
+                <li>Developed the backend with Laravel, paired with a Bootstrap 5 + Vanilla JS web frontend and a React Native mobile app.</li>
+                <li>Implemented biometric authentication for secure access and identity verification.</li>
+              </ul>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Laravel</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Bootstrap 5</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">React Native</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Supabase</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Obeso Medical Clinic Management System -->
+        <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
+          <div class="pl-10 sm:pl-0 sm:text-right sm:order-1">
+            <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <div class="rounded-xl border border-blue-500/20 bg-white/[0.03] p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1 sm:flex-row-reverse">
+                <h3 class="text-blue-400 font-semibold">FullStack Developer</h3>
+                <span class="text-xs text-gray-500">2025 – 2026</span>
+              </div>
+              <p class="text-gray-300 text-sm mb-3">Obeso Medical Clinic Management System</p>
+              <ul class="text-sm text-gray-400 space-y-1.5 mb-4 list-disc list-inside sm:text-right">
+                <li>Streamlined clinic operations: patient records, doctor consultations, billing, and inventory.</li>
+                <li>Built with Python (Flask), PHP, Bootstrap 5, Vanilla JavaScript, and MySQL.</li>
+                <li>Integrated ML (Pandas, Decision Tree, Random Forest) for data-driven decision support.</li>
+                <li>Implemented role-based access control and secure authentication.</li>
+              </ul>
+              <div class="flex flex-wrap gap-2 sm:justify-end">
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Python (Flask)</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">PHP</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">MySQL</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Pandas / ML</span>
+              </div>
+            </div>
+          </div>
+          <div class="hidden sm:block sm:order-2"></div>
+        </div>
+
+        <!-- Personal Portfolio -->
+        <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
+          <div class="hidden sm:block"></div>
+          <div class="pl-10 sm:pl-0">
+            <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+            <div class="rounded-xl border border-blue-500/20 bg-white/[0.03] p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h3 class="text-blue-400 font-semibold">Frontend Developer</h3>
+                <span class="text-xs text-gray-500">2026</span>
+              </div>
+              <p class="text-gray-300 text-sm mb-3">Personal Portfolio Website</p>
+              <ul class="text-sm text-gray-400 space-y-1.5 mb-4 list-disc list-inside">
+                <li>Designed and built this personal profile site from scratch.</li>
+                <li>Responsive layout and UI with Tailwind CSS, including hover-glow effects and a sticky navbar.</li>
+                <li>Modular navbar loaded dynamically via fetch, with active-link highlighting on click.</li>
+                <li>Used Node.js (npm/npx) to run the Tailwind build pipeline.</li>
+              </ul>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">HTML</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Tailwind CSS</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">JavaScript</span>
+                <span class="text-[11px] text-gray-300 bg-white/5 rounded-full px-2.5 py-0.5">Node.js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & CERTIFICATE  -->
+<section id="education" class="border-t border-white/5 bg-white/[0.02]">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
+    <p class="text-blue-500 font-mono text-sm mb-2 text-center sm:text-left">04 / education</p>
+    <h2 class="text-2xl sm:text-3xl font-bold mb-12 text-center sm:text-left">Education &amp; <span class="text-blue-500">Certificates</span></h2>
+ 
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+ 
+      <!-- College -->
+      <div class="rounded-2xl border border-blue-500/20 bg-white/[0.03] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-blue-400 font-semibold">Cebu Technological University</h3>
+          <span class="text-xs text-gray-500">2023 – Present</span>
+        </div>
+        <p class="text-gray-300 text-sm mb-3">Bachelor of Science in Information Systems</p>
+        <ul class="text-sm text-gray-400 space-y-1.5 list-disc list-inside">
+          <li>Applies database management, system analysis, and design techniques.</li>
+          <li>Utilizes programming and web development for real-world applications.</li>
+          <li>Demonstrates strong problem-solving and critical-thinking skills.</li>
+          <li>Communicates effectively in technical and non-technical environments.</li>
+        </ul>
+      </div>
+ 
+      <!-- Senior High -->
+      <div class="rounded-2xl border border-blue-500/20 bg-white/[0.03] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-blue-400 font-semibold">Don Andres Soriano National High School</h3>
+          <span class="text-xs text-gray-500">2016 – 2023</span>
+        </div>
+        <p class="text-gray-300 text-sm mb-3">TVL – Computer Systems Servicing</p>
+        <ul class="text-sm text-gray-400 space-y-1.5 list-disc list-inside">
+          <li>Learned basic computer hardware maintenance, troubleshooting, and OS installation.</li>
+          <li>Troubleshot software issues and configured external devices and peripherals.</li>
+          <li>Set up and maintained basic client-server environments using Windows Server.</li>
+          <li>Practiced basic networking: LAN cable preparation, IP configuration, and network setup.</li>
+          <li>Learned basic computer maintenance and hardware replacement.</li>
+          <li>Developed basic technical support and troubleshooting skills.</li>
+          <li>Learned basic first aid and Basic Life Support (BLS).</li>
+          <li>Developed typing, documentation, and general computer skills.</li>
+        </ul>
+      </div>
+ 
+      <!-- Certificate: NC II -->
+      <div class="rounded-2xl border border-purple-500/20 bg-purple-500/[0.04] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-purple-400 font-semibold">National Certificate II</h3>
+          <span class="text-xs text-gray-500">2023</span>
+        </div>
+        <p class="text-gray-300 text-sm mb-3">Computer System Servicing</p>
+        <ul class="text-sm text-gray-400 space-y-1.5 list-disc list-inside">
+          <li>Completed comprehensive training in computer system servicing.</li>
+          <li>Developed skills in technical support, networking, and troubleshooting.</li>
+          <li>Applied knowledge to improve system performance and basic UI functionality.</li>
+        </ul>
+      </div>
+ 
+      <!-- Certificate: BLS -->
+      <div class="rounded-2xl border border-purple-500/20 bg-purple-500/[0.04] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-purple-400 font-semibold">Basic Life Support Certificate</h3>
+          <span class="text-xs text-gray-500">2023</span>
+        </div>
+        <p class="text-gray-300 text-sm mb-3">First Aid and Bandaging</p>
+        <ul class="text-sm text-gray-400 space-y-1.5 list-disc list-inside">
+          <li>Trained in CPR, basic airway management, and use of AEDs.</li>
+        </ul>
+      </div>
+ 
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 py-20 sm:py-8 text-center">
+      <p class="text-purple-400 font-mono text-sm font-semibold tracking-widest mb-4">GET IN TOUCH</p>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-6">Let's work together!</h3>
+      <p class="text-gray-400 mb-8">If you have a project in mind or just want to say hi, feel free to reach out. I'm always open to discussing new opportunities, creative ideas, or collaborations.</p>
+      <a href="mailto:christopher.dignos@example.com" class="inline-block bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-4 rounded-full transition duration-300">
+        Email Me  
+      </a>
+    </div>
+    <div class="mx-auto text-center text-gray-400 text-sm">
+      &copy; 2026 Christopher S. Dignos. All rights reserved.
+    </div>
+  </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+<script src="./javascript.js"></script>
+
+</html>
