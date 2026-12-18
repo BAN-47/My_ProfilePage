@@ -1,34 +1,4 @@
 
-    document.querySelectorAll('nav a[href^="#"]').forEach(link => {
-  link.addEventListener('click', (e) => {
-    e.preventDefault();
-    const targetId = link.getAttribute('href').slice(1);
-    const target = document.getElementById(targetId);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
-  });
-});
-
-function initNavClickHighlight() {
-  const navLinks = document.querySelectorAll('[data-nav-link]');
-
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      navLinks.forEach(l => {
-        l.classList.remove('bg-gray-950/50', 'text-white');
-        l.classList.add('text-gray-300');
-      });
-      link.classList.remove('text-gray-300');
-      link.classList.add('bg-gray-950/50', 'text-white');
-    });
-  });
-}
-
-document.addEventListener('DOMContentLoaded', initNavClickHighlight);
-
-
-
 // ---- Theme toggle (dark / light) ----
 function initThemeToggle() {
   const root = document.documentElement;
@@ -73,7 +43,7 @@ function initNavClickHighlight() {
   });
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+function initializePage() {
   initThemeToggle();
   initNavClickHighlight();
   document.querySelectorAll('.skills-stack-track').forEach(track => {
@@ -90,7 +60,13 @@ document.addEventListener('DOMContentLoaded', () => {
   initAboutTabs();
   initSkillsTrainToggle();
   initProjectGallery();
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializePage, { once: true });
+} else {
+  initializePage();
+}
 
 function initProjectGallery() {
   const projects = {
@@ -100,9 +76,17 @@ function initProjectGallery() {
       highlights: ['Designed relational data structures for faculty, subjects, rooms, sections, and scheduling records.', 'Implemented schedule management and automated checks for overlapping faculty, rooms, and sections.', 'Collaborated on data-mining approaches for schedule suggestions based on scheduling rules and academic data.'],
       tags: ['Laravel', 'PHP', 'Tailwind CSS', 'Supabase / PostgreSQL', 'REST APIs', 'Laravel Cloud'],
       shots: [
-        { src: './images/projects/skedyul-web-1.jpg', caption: 'Faculty schedule board — replace with your screenshot' },
-        { src: './images/projects/skedyul-web-2.jpg', caption: 'Schedule management view — replace with your screenshot' }
-      ], demo: 'https://skedyul-production-jblkxy.laravel.cloud/', repo: 'https://github.com/BAN-47?tab=repositories', apk: ''
+        { src: './images/projects/skedyulweb/LoginPage.png', caption: 'Log In page' },
+        { src: './images/projects/skedyulweb/RegisterPage.png', caption: 'Register Page' },
+        { src: './images/projects/skedyulweb/adminDashboard.png', caption: 'Admin Side Dashboard' },
+        { src: './images/projects/skedyulweb/adminUserAccounts.png', caption: 'Admin UserAccounts' },
+        { src: './images/projects/skedyulweb/PBS.png', caption: 'PBS' },
+        { src: './images/projects/skedyulweb/PBT.png', caption: 'PBT' },
+        { src: './images/projects/skedyulweb/DepartmentsDean.png', caption: 'Department Dean' },
+        { src: './images/projects/skedyulweb/DeanViewSchedule.png', caption: 'Dean View Schedule' },
+        { src: './images/projects/skedyulweb/Passkey.png', caption: 'Passkey' }
+
+      ], demo: 'https://skedyul-production-jblkxy.laravel.cloud/', repo: 'https://github.com/BAN-47/Skedyul', apk: ''
     },
     'obeso-clinic': {
       role: 'Full-Stack Developer', title: 'Obeso Medical Clinic Management System', date: '2025–2026', category: 'Full-Stack',
@@ -112,7 +96,7 @@ function initProjectGallery() {
       shots: [
         { src: './images/projects/obeso-clinic-1.jpg', caption: 'Clinic dashboard — replace with your screenshot' },
         { src: './images/projects/obeso-clinic-2.jpg', caption: 'Clinic workflow — replace with your screenshot' }
-      ], demo: '', repo: 'https://github.com/BAN-47?tab=repositories', apk: ''
+      ], demo: '', repo: 'https://github.com/BAN-47/Obeso-Medical-Clinic-Management-System', apk: ''
     },
     'skedyul-mobile': {
       role: 'Mobile Application Developer', title: 'Skedyul — Mobile Application', date: '2025–Present', category: 'Mobile',
@@ -122,16 +106,17 @@ function initProjectGallery() {
       shots: [
         { src: './images/projects/skedyul-mobile-1.jpg', caption: 'Faculty schedule companion view — replace with your screenshot' },
         { src: './images/projects/skedyul-mobile-2.jpg', caption: 'Mobile schedule details — replace with your screenshot' }
-      ], demo: '', repo: 'https://github.com/BAN-47?tab=repositories', apk: './downloads/skedyul-mobile.apk'
+      ], demo: '', repo: 'https://github.com/BAN-47/Skedyul-Mobile-App', apk: './downloads/application-c0def9ce-5cb1-4c41-894b-af59aeb69914.apk'
     },
+
     'portfolio-site': {
       role: 'Frontend Developer', title: 'Personal Portfolio Website', date: '2026', category: 'Frontend',
       summary: 'Responsive portfolio presenting development projects, skills, and education with interactive navigation and theme support.',
       highlights: ['Designed and built the profile website with responsive layouts.', 'Added a theme toggle, smooth in-page navigation, and interactive project details.', 'Configured Tailwind CSS using a Node.js and npm build workflow.'],
       tags: ['HTML5', 'Tailwind CSS', 'JavaScript', 'Node.js'],
       shots: [
-        { src: './images/projects/portfolio-1.jpg', caption: 'Portfolio home — replace with your screenshot' },
-        { src: './images/projects/portfolio-2.jpg', caption: 'Portfolio skills and projects — replace with your screenshot' }
+        { src: './images/projects/My_ProfilePage/Techstack.png', caption: 'Portfolio Techstack' },
+        { src: './images/projects/My_ProfilePage/Projects.png', caption: 'Portfolio Projects' }
       ], demo: 'https://cd-profile-page.vercel.app/', repo: 'https://github.com/BAN-47/My_ProfilePage', apk: ''
     }
   };
@@ -164,7 +149,15 @@ function initProjectGallery() {
     document.getElementById('gallery-count').textContent = `${activeShot + 1} / ${activeProject.shots.length}`;
     document.getElementById('image-modal-picture').src = main.src;
     document.getElementById('image-modal-caption').textContent = shot.caption;
-    document.querySelectorAll('.gallery-thumb').forEach((thumb, i) => thumb.classList.toggle('is-active', i === activeShot));
+    const thumbnails = document.getElementById('gallery-thumbnails');
+    [...thumbnails.children].forEach((thumb, i) => thumb.classList.toggle('is-active', i === activeShot));
+    const selected = thumbnails.children[activeShot];
+    if (selected && thumbnails.clientWidth) {
+      const offset = selected.offsetLeft - thumbnails.offsetLeft;
+      if (offset < thumbnails.scrollLeft || offset + selected.offsetWidth > thumbnails.scrollLeft + thumbnails.clientWidth) {
+        thumbnails.scrollTo({ left: offset, behavior: 'smooth' });
+      }
+    }
   }
   function stepShot(direction) {
     activeShot = (activeShot + direction + activeProject.shots.length) % activeProject.shots.length;
