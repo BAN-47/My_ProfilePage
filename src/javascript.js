@@ -105,8 +105,12 @@ function initProjectGallery() {
       highlights: ['Built schedule and faculty information screens with React Native and TypeScript.', 'Coordinated navigation and mobile features with Laravel REST APIs.', 'Tested and troubleshot the app on Android devices using Expo and ADB.'],
       tags: ['React Native', 'TypeScript', 'Expo / Expo Go', 'Expo Router', 'Laravel REST APIs', 'Android SDK / ADB'],
       shots: [
-        { src: './images/projects/skedyul-mobile-1.jpg', caption: 'Faculty schedule companion view — replace with your screenshot' },
-        { src: './images/projects/skedyul-mobile-2.jpg', caption: 'Mobile schedule details — replace with your screenshot' }
+        { src: './images/projects/SkedyulMobile/MySchedule.jpg', caption: 'MySchedule' },
+        { src: './images/projects/SkedyulMobile/MySchedule2.jpg', caption: 'MySchedule2' },
+        { src: './images/projects/SkedyulMobile/MySubjects.jpg', caption: 'MySubjects' },
+        { src: './images/projects/SkedyulMobile/ProfileSettings.jpg', caption: 'ProfileSettings' },
+        { src: './images/projects/SkedyulMobile/Security.jpg', caption: 'Security' },
+
       ], demo: '', repo: 'https://github.com/BAN-47/Skedyul-Mobile-App', apk: './downloads/skedyul-mobile.apk'
     },
 
