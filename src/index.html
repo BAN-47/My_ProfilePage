@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Christopher S. Dignos — BSIS student and aspiring developer focused on web applications, mobile development, and IT support.">
+  <title>Christopher S. Dignos | Developer Portfolio</title>
   <link href="./output.css" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="./images/CD-favicon.png">
 </head>
@@ -50,7 +52,7 @@
         <!-- design navbar -->
         <div class="flex flex-1 items-center justify-between">
           <div class="flex shrink-0 items-center">
-             <img src="./images/Christopher Logo.png" alt="Christopher S. Dignos" class="h-10 w-auto" />
+             <img src="./images/Christopher Logo.png" alt="Christopher S. Dignos" class="brand-logo h-10 w-auto" />
           </div>
           <div class="absolute left-1/2 hidden -translate-x-1/2 sm:block">
             <div class="hidden sm:flex items-center gap-6">
@@ -58,10 +60,14 @@
                 class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Home</a>
               <a href="#about" data-nav-link
                 class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">About</a>
+              <a href="#skills" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Skills</a>
               <a href="#projects" data-nav-link
                 class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Projects</a>
               <a href="#education" data-nav-link
                 class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Education</a>
+              <a href="#contact" data-nav-link
+                class="rounded-md px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Contact</a>
             </div>
           </div>
         </div>
@@ -88,10 +94,14 @@
           class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Home</a>
         <a href="#about" data-nav-link
           class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">About</a>
+        <a href="#skills" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Skills</a>
         <a href="#projects" data-nav-link
           class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Projects</a>
         <a href="#education" data-nav-link
           class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Education</a>
+        <a href="#contact" data-nav-link
+          class="block rounded-md px-3 py-2 text-base font-medium text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/5 hover:text-gray-900 dark:hover:text-white">Contact</a>
       </div>
     </el-disclosure>
 
@@ -100,107 +110,63 @@
   <!-- HOME -->
   <main>
     <section id="home" class="relative overflow-hidden">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24 grid sm:grid-cols-2 gap-12 items-center">
-
-        <!-- Left: text -->
-        <div class="text-center sm:text-left">
-          <h1 class="text-3xl sm:text-5xl font-bold mb-3">
-            Hi, It's <span class="text-blue-500">Christopher S. Dignos</span>
-          </h1>
-          <p class="text-xl sm:text-2xl font-medium text-gray-700 dark:text-gray-300 mb-6">
-            I'm a <span class="text-blue-500">Full-Stack Web Developer</span>
-          </p>
-          <p class="max-w-md mx-auto sm:mx-0 text-gray-600 dark:text-gray-400 mb-8">
-            BSIS student at Cebu Technological University and aspiring Web Developer. Experienced with Java, Python,
-            React, Tailwind CSS, Laravel, and Supabase. Passionate about building modern web applications, solving
-            problems, and continuously learning new technologies.
-          </p>
-
-          <!-- socials -->
-          <div class="flex items-center justify-center sm:justify-start gap-4 mb-8">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-20 sm:py-28">
+        <div class="grid sm:grid-cols-[minmax(0,1fr)_380px] gap-8 sm:gap-12 items-center max-w-6xl">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-4 py-2 text-sm font-mono text-gray-700 dark:text-gray-300 mb-6">
+            <span class="size-2 rounded-full bg-emerald-500"></span>
+            Open to Internships &amp; Junior Developer Roles
+          </div>
+          <h1 class="text-4xl sm:text-6xl font-bold tracking-tight mb-4">Hi, I’m <span class="text-blue-500">Christopher<br class="hidden sm:block"> S. Dignos</span></h1>
+          <p class="text-lg sm:text-xl font-semibold text-gray-700 dark:text-gray-300 mb-5">I build <span id="hero-role" class="text-cyan-500">Full-Stack Web Applications</span><span class="hero-cursor" aria-hidden="true">|</span></p>
+          <p class="max-w-2xl text-gray-600 dark:text-gray-400 leading-relaxed mb-7">BSIS student at Cebu Technological University turning real-world problems—from faculty scheduling to medical clinic operations—into fast, reliable web and mobile software.</p>
+          <div class="flex flex-wrap gap-3 mb-7">
+            <a href="#projects" class="inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-500 transition-colors">Explore My Work <span aria-hidden="true">↓</span></a>
+            <a href="mailto:christopherdignos90@gmail.com" class="inline-flex items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-5 py-3 text-sm font-semibold text-gray-800 dark:text-gray-200 hover:border-blue-500 transition-colors"><svg aria-hidden="true" class="size-4 text-blue-600 dark:text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg>Email Me</a>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 text-sm">
+            <span class="font-mono text-gray-500 dark:text-gray-400 mr-1">Connect:</span>
             <a href="https://github.com/BAN-47" aria-label="GitHub" target="_blank"
-              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-500 dark:text-blue-400 hover:bg-blue-500 hover:text-white dark:hover:text-black transition-colors">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
-                <path
-                  d="M12 .5C5.73.5.98 5.24.98 11.5c0 4.86 3.15 8.98 7.52 10.43.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.06.67-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.4 0-1.2.43-2.17 1.13-2.94-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.12a10.5 10.5 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.52.22 2.64.11 2.92.7.77 1.13 1.74 1.13 2.94 0 4.2-2.56 5.12-5.01 5.39.39.34.74 1.02.74 2.05 0 1.48-.01 2.67-.01 3.03 0 .29.2.64.76.53 4.36-1.46 7.51-5.58 7.51-10.43C23.02 5.24 18.27.5 12 .5Z" />
-              </svg>
-            </a>
+              class="rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-4 py-2 text-gray-700 dark:text-gray-300 hover:border-blue-500 hover:text-blue-500 transition-colors">GitHub</a>
             <a href="https://www.linkedin.com/in/dignos-christopher-5896562aa/" aria-label="LinkedIn" target="_blank"
-              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-500 dark:text-blue-400 hover:bg-blue-500 hover:text-white dark:hover:text-black transition-colors">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
-                <path
-                  d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8.5h4V23h-4V8.5ZM8.5 8.5h3.83v1.98h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.72c0-1.6-.03-3.66-2.23-3.66-2.24 0-2.58 1.75-2.58 3.55V23h-4V8.5Z" />
-              </svg>
-            </a>
+              class="rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-4 py-2 text-gray-700 dark:text-gray-300 hover:border-blue-500 hover:text-blue-500 transition-colors">LinkedIn</a>
             <a href="https://facebook.com/christopher.dignos.16" target="_blank" rel="noopener noreferrer"
               aria-label="Facebook"
-              class="size-10 flex items-center justify-center rounded-full border border-blue-500/40 text-blue-500 dark:text-blue-400 hover:bg-blue-500 hover:text-white dark:hover:text-black transition-colors">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="size-5">
-                <path
-                  d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.25-1.5 1.6-1.5h1.7V3.4C16.5 3.3 15.6 3.2 14.6 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.3H7.8v3.2h2.6v8h3.1Z" />
-              </svg>
-            </a>
-          </div>
-
-          <!-- CTAs -->
-          <div class="flex flex-wrap justify-center sm:justify-start gap-4">
-            <a href="mailto:christopherdignos90@gmail.com"
-              class="rounded-full bg-blue-500 px-6 py-3 text-sm font-semibold text-white dark:text-black hover:bg-blue-400 transition-colors">christopherdignos90@gmail.com</a>
+              class="rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-4 py-2 text-gray-700 dark:text-gray-300 hover:border-blue-500 hover:text-blue-500 transition-colors">Facebook</a>
           </div>
         </div>
-
-        <!-- Right: glowing photo -->
         <div class="group relative mx-auto size-72 sm:size-96">
-          <div
-            class="absolute -inset-8 rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.7)_0%,rgba(59,130,246,0.35)_50%,transparent_75%)] opacity-70 blur-md transition-all duration-500 group-hover:opacity-100 group-hover:blur-xl group-hover:-inset-20">
-          </div>
-          <img src="./images/Dignos.png" alt="Christopher"
-            class="relative size-full rounded-full object-cover border-4 border-blue-500/40 transition-transform duration-500 group-hover:scale-105" />
+          <div class="absolute -inset-5 rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.5)_0%,rgba(59,130,246,0.18)_55%,transparent_75%)] blur-md"></div>
+          <img src="./images/Dignos.png" alt="Portrait of Christopher S. Dignos" class="relative size-full rounded-full object-cover border-4 border-blue-500/40 shadow-xl transition-transform duration-300 group-hover:scale-[1.03]" />
         </div>
-
+        </div>
       </div>
     </section>
 
 
     <!-- ABOUT -->
     <section id="about" class="border-t border-black/5 dark:border-white/5">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24 grid sm:grid-cols-2 gap-12 items-center">
-
-        <!-- Left: photo with same glow treatment as hero -->
-        <div class="group relative mx-auto size-64 sm:size-80 order-1 sm:order-none">
-          <div
-            class="absolute -inset-6 rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.7)_0%,rgba(59,130,246,0.35)_50%,transparent_75%)] opacity-60 blur-md transition-all duration-500 group-hover:opacity-90 group-hover:blur-lg group-hover:-inset-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 py-16 sm:py-20">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
+          <div><p class="text-blue-500 font-mono text-sm mb-2">01 / about</p><h2 class="text-3xl sm:text-4xl font-bold">About <span class="text-blue-500">Me</span></h2></div>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="About Christopher">
+            <button id="about-tab-1" class="about-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="about-panel" data-about-tab="0">01. Hardware Roots</button>
+            <button id="about-tab-2" class="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel" data-about-tab="1">02. College &amp; Code</button>
+            <button id="about-tab-3" class="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel" data-about-tab="2">03. What Drives Me</button>
           </div>
-          <img src="./images/Dignos.png" alt="Christopher"
-            class="relative size-full rounded-full object-cover border-4 border-blue-500/40 transition-transform duration-500 group-hover:scale-105" />
         </div>
-
-        <!-- Right: bio -->
-        <div class="text-center sm:text-left">
-          <p class="text-blue-500 font-mono text-sm mb-2">01 / about</p>
-          <h2 class="text-2xl sm:text-3xl font-bold mb-6">About <span class="text-blue-500">Me</span></h2>
-
-          <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-            I've always been interested in computers. During high school,
-            I enjoyed fixing computers and helping others troubleshoot technical problems. That
-            curiosity eventually led me to pursue the software side of technology in college.
-          </p>
-          <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-            I'm currently a BSIS student at Cebu Technological University,
-            where I've developed experience in both frontend and backend development using Java, JavaScript, PHP, and Python. Through
-            academic projects and real-world experiences, I've worked on systems such as a medical clinic management system
-            and a web-based faculty scheduling system, giving me the opportunity to understand and solve practical client needs.
-          </p>
-          <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-            I'm still at the early stage of my career, but I'm passionate about technology,
-            problem-solving, and continuous learning. I'm eager to explore new technologies,
-            improve my skills, and grow as a developer while creating useful and reliable software.
-          </p>
-
-          <a href="mailto:christopherdignos90@gmail.com"
-            class="inline-block rounded-full bg-blue-500 px-6 py-3 text-sm font-semibold text-white dark:text-black hover:bg-blue-400 transition-colors">Hire Me</a>
+        <div class="grid lg:grid-cols-[1.35fr_1fr] gap-6">
+          <article id="about-panel" role="tabpanel" aria-labelledby="about-tab-1" class="about-story-card">
+            <div class="about-story-content"><h3 class="text-lg font-bold mb-4 flex items-center gap-3"><svg id="about-story-icon" class="size-5 shrink-0 text-cyan-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 10h4v4h-4z"/></svg><span id="about-story-title">From Fixing PCs to Writing Software</span></h3><p id="about-story-copy" class="text-gray-600 dark:text-gray-300 leading-relaxed">I've always been curious about how computers work. During high school in Computer Systems Servicing, I enjoyed fixing hardware, setting up networks, and helping others troubleshoot technical problems—which sparked my leap into software engineering.</p></div>
+            <div class="about-story-footer"><span id="about-story-chapter">Chapter 1 of 3 · Hardware Roots</span><a href="#contact" class="rounded-full bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-5 py-2 transition-colors">Hire Me</a></div>
+          </article>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <article class="about-stat-card border-cyan-500/30"><svg class="size-5 text-cyan-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16.5 3.5 21l4.5-1.5L19 8.5 15.5 5 5 16.5Z"/><path d="m13.5 7 3.5 3.5M18 3l.6 2.4L21 6l-2.4.6L18 9l-.6-2.4L15 6l2.4-.6L18 3Z"/></svg><strong>4+</strong><p>Web, Mobile &amp; ML Projects</p></article>
+            <article class="about-stat-card border-emerald-500/30"><svg class="size-5 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.3V16c2.8 2.2 7.2 2.2 10 0v-4.7M21 9v6"/></svg><strong>BSIS</strong><p>Cebu Technological University</p></article>
+            <article class="about-stat-card border-purple-500/30"><svg class="size-5 text-purple-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 2 1.2 2.4-.1.8 2.2 2 1.3-.6 2.3.6 2.3-2 1.3-.8 2.2-2.4-.1L12 17l-2-1.2-2.4.1-.8-2.2-2-1.3.6-2.3-.6-2.3 2-1.3.8-2.2 2.4.1L12 3Z"/><path d="m9 10.5 2 2 4-4"/></svg><strong>NC II</strong><p>Computer Systems Servicing</p></article>
+            <article class="about-stat-card border-amber-500/30"><svg class="size-5 text-amber-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><strong>Cebu</strong><p>Toledo City, Philippines</p></article>
+          </div>
         </div>
-
       </div>
     </section>
 
@@ -208,9 +174,15 @@
     <section id="skills" class="border-t border-black/5 dark:border-white/5 bg-black/[0.02] dark:bg-white/[0.02]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
         <p class="text-blue-500 font-mono text-sm mb-2 text-center sm:text-left">02 / skills</p>
-        <h2 class="text-2xl sm:text-3xl font-bold mb-12 text-center sm:text-left">My <span class="text-blue-500">Tech Stack</span></h2>
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <h2 class="text-2xl sm:text-3xl font-bold text-center sm:text-left">My <span class="text-blue-500">Tech Stack</span></h2>
+          <button id="toggle-skills-train" type="button" aria-pressed="false" class="inline-flex items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 px-4 py-2 text-sm font-semibold text-gray-800 dark:text-gray-200 hover:border-blue-500 transition-colors"><svg id="skills-train-toggle-icon" class="size-4 text-blue-600 dark:text-blue-400" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M8 7v6m4-6v6" stroke-linecap="round"/></svg><span id="skills-train-toggle-label">Pause Train</span></button>
+        </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div id="skills-stack-box" class="skills-stack-box">
+        <div id="skills-stack-train" class="skills-stack-train" aria-label="Two continuously moving skill lanes">
+          <div class="skills-stack-lane skills-stack-lane-forward">
+            <div class="skills-stack-track">
 
           <!-- Languages -->
           <div class="rounded-2xl border border-cyan-500/20 bg-cyan-500/[0.06] dark:bg-cyan-500/[0.04] p-6">
@@ -221,6 +193,9 @@
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">PHP</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">C</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">JavaScript</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">SQL</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">TypeScript (learning)</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">C# (basic)</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">OOP</span>
             </div>
           </div>
@@ -233,6 +208,8 @@
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">CSS</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Bootstrap 5</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">React Native</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Responsive Web Design</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">HTML5 / CSS3</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Tailwind CSS</span>
             </div>
           </div>
@@ -244,6 +221,8 @@
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Laravel</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Python (Flask)</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">PHP</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">REST API Development</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">API Integration</span>
             </div>
           </div>
 
@@ -251,8 +230,33 @@
           <div class="rounded-2xl border border-purple-500/20 bg-purple-500/[0.06] dark:bg-purple-500/[0.04] p-6">
             <h3 class="text-purple-600 dark:text-purple-400 font-semibold tracking-wide mb-4">DATABASE</h3>
             <div class="flex flex-wrap gap-2">
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Supabase</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">PostgreSQL</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">MySQL</span>
-              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Supabase (PostgreSQL)</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Database Design &amp; Management</span>
+            </div>
+          </div>
+
+            </div>
+          </div>
+          <div class="skills-stack-divider"><span>My Additional Information</span></div>
+          <div class="skills-stack-lane skills-stack-lane-reverse">
+            <div class="skills-stack-track">
+          <!-- AI-Assisted Development & Tools -->
+          <div class="rounded-2xl border border-violet-500/20 bg-violet-500/[0.06] dark:bg-violet-500/[0.04] p-6">
+            <h3 class="text-violet-600 dark:text-violet-400 font-semibold tracking-wide mb-4">AI-ASSISTED DEVELOPMENT &amp; TOOLS</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Claude Code CLI</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">OpenCode CLI</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Kiro CLI</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">OpenRouter / NVIDIA NIM</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">9route</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Cursor IDE / Kilo Code</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">AI Skills / Agentic AI</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Pandas / scikit-learn</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Decision Tree</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Predictive Modeling</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">AI-Assisted Debugging &amp; Research</span>
             </div>
           </div>
 
@@ -264,9 +268,29 @@
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Git</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Node.js</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Postman</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Laravel Cloud</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Vercel</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Expo / Android SDK (ADB)</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Expo Router / Metro Bundler</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Android Development &amp; Testing</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">VS Code</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Eclipse</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">PyCharm</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Render / InfinityFree / Railway</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">XAMPP / Windows</span>
+            </div>
+          </div>
+
+          <!-- IT Support & Networking -->
+          <div class="rounded-2xl border border-rose-500/20 bg-rose-500/[0.06] dark:bg-rose-500/[0.04] p-6">
+            <h3 class="text-rose-600 dark:text-rose-400 font-semibold tracking-wide mb-4">IT SUPPORT &amp; NETWORKING</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">PC Assembly &amp; Maintenance</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">OS Installation &amp; Configuration</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Hardware &amp; Software Troubleshooting</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">LAN Cabling / IP Configuration</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Windows Server &amp; Client Maintenance</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">External Device Configuration</span>
             </div>
           </div>
 
@@ -275,123 +299,64 @@
             <h3 class="text-pink-600 dark:text-pink-400 font-semibold tracking-wide mb-4">SOFT SKILLS</h3>
             <div class="flex flex-wrap gap-2">
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Communication</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Team Collaboration</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Adaptability</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Problem Solving</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Time Management</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Active Listening</span>
               <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Critical Thinking</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Task Coordination</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Technical Research</span>
+              <span class="text-sm text-gray-800 dark:text-gray-200 bg-black/5 dark:bg-white/5 rounded-lg px-3 py-1.5">Continuous Learning</span>
             </div>
           </div>
 
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS TIMELINE -->
+    <!-- PROJECT GALLERY. Replace each placeholder src with your screenshot file in src/images/projects/. -->
     <section id="projects" class="border-t border-black/5 dark:border-white/5">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
-        <p class="text-blue-500 font-mono text-sm mb-2 text-center">03 / projects</p>
-        <h2 class="text-2xl sm:text-3xl font-bold mb-16 text-center">My <span class="text-blue-500">Projects</span></h2>
-
-        <div class="relative">
-          <!-- center line (desktop only) -->
-          <div class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-blue-500/30"></div>
-          <!-- left line (mobile only) -->
-          <div class="sm:hidden absolute left-4 top-0 bottom-0 w-px bg-blue-500/30"></div>
-
-          <div class="space-y-10 sm:space-y-16">
-
-            <!-- Skedyul -->
-            <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
-              <div class="hidden sm:block"></div>
-              <div class="pl-10 sm:pl-0">
-                <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <div class="rounded-xl border border-blue-500/20 bg-black/[0.03] dark:bg-white/[0.03] p-6">
-                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                    <h3 class="text-blue-600 dark:text-blue-400 font-semibold">FullStack Developer</h3>
-                    <span class="text-xs text-gray-500">Present</span>
-                  </div>
-                  <p class="text-gray-700 dark:text-gray-300 text-sm mb-3">Skedyul — Cebu Technological University (Capstone)</p>
-                  <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5 mb-4 list-disc list-inside">
-                    <li>Built a web-based faculty scheduling and plotting system as a capstone project.</li>
-                    <li>Developed the backend with Laravel, paired with a Bootstrap 5 + Vanilla JS web frontend and a React Native mobile app.</li>
-                    <li>Implemented biometric authentication for secure access and identity verification.</li>
-                  </ul>
-                  <div class="flex flex-wrap gap-2">
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Laravel</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Bootstrap 5</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">React Native</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Supabase</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Obeso Medical Clinic Management System -->
-            <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
-              <div class="pl-10 sm:pl-0 sm:text-right sm:order-1">
-                <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <div class="rounded-xl border border-blue-500/20 bg-black/[0.03] dark:bg-white/[0.03] p-6">
-                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1 sm:flex-row-reverse">
-                    <h3 class="text-blue-600 dark:text-blue-400 font-semibold">FullStack Developer</h3>
-                    <span class="text-xs text-gray-500">2025 – 2026</span>
-                  </div>
-                  <p class="text-gray-700 dark:text-gray-300 text-sm mb-3">Obeso Medical Clinic Management System</p>
-                  <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5 mb-4 list-disc list-inside sm:text-right">
-                    <li>Streamlined clinic operations: patient records, doctor consultations, billing, and inventory.</li>
-                    <li>Built with Python (Flask), PHP, Bootstrap 5, Vanilla JavaScript, and MySQL.</li>
-                    <li>Integrated ML (Pandas, Decision Tree, Random Forest) for data-driven decision support.</li>
-                    <li>Implemented role-based access control and secure authentication.</li>
-                  </ul>
-                  <div class="flex flex-wrap gap-2 sm:justify-end">
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Python (Flask)</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">PHP</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">MySQL</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Pandas / ML</span>
-                  </div>
-                </div>
-              </div>
-              <div class="hidden sm:block sm:order-2"></div>
-            </div>
-
-            <!-- Personal Portfolio -->
-            <div class="relative sm:grid sm:grid-cols-2 sm:gap-10 items-start">
-              <div class="hidden sm:block"></div>
-              <div class="pl-10 sm:pl-0">
-                <span class="hidden sm:block absolute left-1/2 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <span class="sm:hidden absolute left-4 -translate-x-1/2 top-1.5 size-3 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
-                <div class="rounded-xl border border-blue-500/20 bg-black/[0.03] dark:bg-white/[0.03] p-6">
-                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                    <h3 class="text-blue-600 dark:text-blue-400 font-semibold">Frontend Developer</h3>
-                    <span class="text-xs text-gray-500">2026</span>
-                  </div>
-                  <p class="text-gray-700 dark:text-gray-300 text-sm mb-3">Personal Portfolio Website</p>
-                  <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5 mb-4 list-disc list-inside">
-                    <li>Designed and built this personal profile site from scratch.</li>
-                    <li>Responsive layout and UI with Tailwind CSS, including hover-glow effects and a sticky navbar.</li>
-                    <li>Modular navbar loaded dynamically via fetch, with active-link highlighting on click.</li>
-                    <li>Used Node.js (npm/npx) to run the Tailwind build pipeline.</li>
-                  </ul>
-                  <div class="flex flex-wrap gap-2">
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">HTML</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Tailwind CSS</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">JavaScript</span>
-                    <span class="text-[11px] text-gray-700 dark:text-gray-300 bg-black/5 dark:bg-white/5 rounded-full px-2.5 py-0.5">Node.js</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-20">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 mb-8">
+          <div><p class="text-blue-500 font-mono text-sm mb-2">04 / projects</p><h2 class="text-3xl sm:text-4xl font-bold">My <span class="text-blue-500">Projects</span></h2><p class="text-sm text-gray-600 dark:text-gray-400 mt-2">Open a project for screenshots, details, and the tools behind it.</p></div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects">
+            <button class="project-filter is-active" data-project-filter="all">All (4)</button><button class="project-filter" data-project-filter="full-stack">Full-Stack</button><button class="project-filter" data-project-filter="mobile">Mobile</button><button class="project-filter" data-project-filter="frontend">Frontend</button>
           </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5" id="project-grid">
+          <article class="project-card" data-project-category="full-stack" data-project-id="skedyul-web">
+            <button class="project-card-open" type="button" data-open-project="skedyul-web" aria-label="Open Skedyul faculty scheduling project details"><img class="project-cover" src="./images/projects/skedyul-web-1.jpg" alt="Skedyul faculty scheduling screenshot" data-image-fallback="Skedyul web screenshot placeholder"><span class="project-card-content"><span class="project-role">Backend &amp; Frontend Developer <b>Present</b></span><strong>Skedyul — CTU Faculty Scheduling</strong><span class="project-summary">Faculty scheduling system for subject plotting, workload balancing, and conflict detection.</span><span class="project-tags">Laravel · Tailwind CSS · Supabase / PostgreSQL · REST APIs</span><span class="project-card-link">▣ Preview screenshots <span>Details ↗</span></span></span></button>
+          </article>
+          <article class="project-card" data-project-category="full-stack" data-project-id="obeso-clinic">
+            <button class="project-card-open" type="button" data-open-project="obeso-clinic" aria-label="Open Obeso Medical Clinic project details"><img class="project-cover" src="./images/projects/obeso-clinic-1.jpg" alt="Obeso Clinic system screenshot" data-image-fallback="Clinic system screenshot placeholder"><span class="project-card-content"><span class="project-role">Full-Stack Developer <b>2025–2026</b></span><strong>Obeso Medical Clinic Management System</strong><span class="project-summary">Clinic operations for records, consultations, billing, inventory, queues, and ML decision support.</span><span class="project-tags">Python Flask · PHP · MySQL · Pandas / scikit-learn</span><span class="project-card-link">▣ Preview screenshots <span>Details ↗</span></span></span></button>
+          </article>
+          <article class="project-card" data-project-category="mobile" data-project-id="skedyul-mobile">
+            <button class="project-card-open" type="button" data-open-project="skedyul-mobile" aria-label="Open Skedyul mobile app project details"><img class="project-cover" src="./images/projects/skedyul-mobile-1.jpg" alt="Skedyul mobile application screenshot" data-image-fallback="Skedyul mobile screenshot placeholder"><span class="project-card-content"><span class="project-role">Mobile Application Developer <b>2025–Present</b></span><strong>Skedyul — Mobile Application</strong><span class="project-summary">Android companion app for faculty schedules, synced with Laravel REST APIs.</span><span class="project-tags">React Native / TypeScript · Expo · Laravel REST APIs · Android SDK</span><span class="project-card-link">▣ Preview screenshots <span>Details ↗</span></span></span></button>
+          </article>
+          <article class="project-card" data-project-category="frontend" data-project-id="portfolio-site">
+            <button class="project-card-open" type="button" data-open-project="portfolio-site" aria-label="Open personal portfolio project details"><img class="project-cover" src="./images/projects/portfolio-1.jpg" alt="Personal portfolio screenshot" data-image-fallback="Portfolio screenshot placeholder"><span class="project-card-content"><span class="project-role">Frontend Developer <b>2026</b></span><strong>Personal Portfolio Website</strong><span class="project-summary">Responsive portfolio with interactive navigation, theme switching, and a moving skills train.</span><span class="project-tags">HTML5 · Tailwind CSS · JavaScript · Node.js</span><span class="project-card-link">▣ Preview screenshots <span>Live site + Repo ↗</span></span></span></button>
+          </article>
         </div>
       </div>
     </section>
+
+    <dialog id="project-modal" class="project-modal">
+      <div class="project-modal-shell"><header class="project-modal-header"><div><p id="project-modal-role" class="project-modal-role"></p><h2 id="project-modal-title"></h2></div><button class="project-modal-close" type="button" data-close-modal aria-label="Close project details">×</button></header>
+        <div class="project-modal-body"><div class="project-gallery"><div class="project-gallery-main"><button id="gallery-prev" class="gallery-arrow" type="button" aria-label="Previous screenshot">‹</button><img id="gallery-image" src="" alt=""><button id="gallery-next" class="gallery-arrow" type="button" aria-label="Next screenshot">›</button></div><div class="gallery-caption"><span id="gallery-caption"></span><span id="gallery-count"></span></div><div id="gallery-thumbnails" class="gallery-thumbnails"></div></div>
+          <div class="project-modal-info"><p id="project-modal-summary"></p><h3>Key Engineering Highlights</h3><ul id="project-modal-highlights"></ul><div id="project-modal-tags" class="project-modal-tags"></div><div class="project-modal-actions"><a id="project-demo-link" href="#" target="_blank" rel="noopener noreferrer">↗ Live Demo</a><a id="project-apk-link" href="./downloads/skedyul-mobile.apk" download hidden>⬇ Download APK</a><a id="project-repo-link" href="https://github.com/BAN-47?tab=repositories" target="_blank" rel="noopener noreferrer">‹› GitHub Repo</a><span id="project-modal-date"></span></div></div>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="image-modal" class="image-modal"><button type="button" data-close-modal class="image-modal-close" aria-label="Close screenshot">×</button><button id="image-prev" type="button" class="image-modal-arrow" aria-label="Previous screenshot">‹</button><img id="image-modal-picture" src="" alt="Project screenshot enlarged"><button id="image-next" type="button" class="image-modal-arrow" aria-label="Next screenshot">›</button><p id="image-modal-caption"></p></dialog>
 
     <!-- EDUCATION & CERTIFICATE  -->
     <section id="education" class="border-t border-black/5 dark:border-white/5 bg-black/[0.02] dark:bg-white/[0.02]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
-        <p class="text-blue-500 font-mono text-sm mb-2 text-center sm:text-left">04 / education</p>
+        <p class="text-blue-500 font-mono text-sm mb-2 text-center sm:text-left">05 / education</p>
         <h2 class="text-2xl sm:text-3xl font-bold mb-12 text-center sm:text-left">Education &amp; <span class="text-blue-500">Certificates</span></h2>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -422,7 +387,7 @@
               <li>Learned computer hardware maintenance, troubleshooting, OS installation, hardware replacement, and peripheral configuration.</li>
               <li>Practiced basic networking (LAN cabling, IP configuration, network setup) and set up client-server environments using Windows Server.</li>
               <li>Developed technical support and troubleshooting skills, along with typing, documentation, and general computer skills.</li>
-              <li>Learned basic first aid and Basic Life Support (BLS).</li>
+              <li>Completed training in first aid, bandaging, CPR, basic airway management, and AED use.</li>
             </ul>
           </div>
 
@@ -457,14 +422,26 @@
     </section>
   </main>
 
-  <footer class="border-t border-black/5 dark:border-white/5">
-    <div class="mx-auto max-w-3xl px-4 sm:px-6 py-20 sm:py-8 text-center">
-      <p class="text-purple-500 dark:text-purple-400 font-mono text-sm font-semibold tracking-widest mb-4">GET IN TOUCH</p>
-      <h3 class="text-2xl sm:text-3xl font-bold mb-6">Let's work together!</h3>
-      <p class="text-gray-600 dark:text-gray-400 mb-8">If you have a project in mind or just want to say hi, feel free to reach out. I'm always open to discussing new opportunities, creative ideas, or collaborations.</p>
-      <a href="mailto:christopher.dignos@example.com" class="inline-block bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-4 rounded-full transition duration-300">
-        Email Me
-      </a>
+  <footer id="contact" class="border-t border-black/5 dark:border-white/5">
+    <div class="mx-auto max-w-7xl px-4 sm:px-8 py-16 sm:py-20 grid lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-16 items-center">
+      <div>
+        <p class="text-purple-500 dark:text-purple-400 font-mono text-sm font-semibold tracking-widest mb-4">GET IN TOUCH</p>
+        <h3 class="text-3xl sm:text-4xl font-bold mb-5">Let’s work together!</h3>
+        <p class="text-gray-600 dark:text-gray-400 mb-6">Interested in collaborating, hiring, or testing one of my projects? Send a quick message or reach me directly.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:christopherdignos90@gmail.com" class="inline-flex items-center gap-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 transition-colors"><svg aria-hidden="true" class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg>Email Christopher</a>
+          <a href="tel:+639471479056" class="inline-flex items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 font-semibold px-5 py-2.5 hover:border-blue-500 transition-colors"><span aria-hidden="true" class="text-purple-500">▯</span>+63 947 147 9056</a>
+        </div>
+        <p class="text-gray-500 dark:text-gray-400 text-sm mt-6">Toledo City, Cebu, Philippines · <a class="text-blue-600 dark:text-blue-400 hover:underline" href="https://cd-profile-page.vercel.app/" target="_blank" rel="noopener noreferrer">christopherdignos90@gmail.com</a></p>
+      </div>
+      <form id="contact-form" class="rounded-3xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900/70 p-6 sm:p-8 grid gap-4 shadow-sm">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="grid gap-2"><label class="text-sm font-semibold" for="contact-name">Your Name</label><input id="contact-name" name="name" placeholder="Jane Doe" required class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 placeholder:text-gray-400 dark:placeholder:text-gray-500" /></div>
+          <div class="grid gap-2"><label class="text-sm font-semibold" for="contact-email">Email Address</label><input id="contact-email" name="email" type="email" placeholder="jane@company.com" required class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 placeholder:text-gray-400 dark:placeholder:text-gray-500" /></div>
+        </div>
+        <div class="grid gap-2"><label class="text-sm font-semibold" for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 placeholder:text-gray-400 dark:placeholder:text-gray-500"></textarea></div>
+        <div class="flex items-center justify-between gap-4"><button type="submit" class="inline-flex items-center gap-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 transition-colors"><span aria-hidden="true">➤</span>Send Message</button><span class="hidden sm:inline text-sm font-mono text-gray-500 dark:text-gray-400">Replies within 24h</span></div>
+      </form>
     </div>
     <div class="mx-auto text-center text-gray-600 dark:text-gray-400 text-sm pb-8">
       &copy; 2026 Christopher S. Dignos. All rights reserved.
