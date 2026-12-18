@@ -17,7 +17,13 @@
 .about-story-content h3 { color: rgb(15 23 42); }
 .dark .about-story-content h3 { color: rgb(241 245 249); }
 .about-story-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid rgb(148 163 184 / .22); margin-top: 2rem; padding-top: 1rem; }
-.about-story-footer span { color: #06b6d4; font: 600 .8rem ui-monospace, monospace; }
+.about-story-footer span { color: #06b6d4; font: 600 .8rem ui-monospace, monospace; min-width: 0; }
+.about-story-footer a { flex: 0 0 auto; white-space: nowrap; text-align: center; }
+@media (max-width: 420px) {
+  .about-story-card { padding: 1.25rem; }
+  .about-story-footer { flex-direction: column; align-items: stretch; gap: .75rem; margin-top: 1.5rem; }
+  .about-story-footer a { display: block; padding: .65rem 1rem; }
+}
 .about-stat-card { min-height: 132px; border-width: 1px; border-radius: 1.1rem; background: rgb(248 250 252); padding: 1.1rem 1.25rem; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
 .dark .about-stat-card { background: rgb(13 17 26 / .92); }
 .about-stat-card strong { margin-top: .35rem; font-size: 1.8rem; line-height: 1.1; color: rgb(15 23 42); }
@@ -130,7 +136,15 @@
 .skills-stack-track > div { width: 372px; min-height: 212px; flex: 0 0 auto; background: rgb(255 255 255 / 0.98); transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background 220ms ease; }
 .dark .skills-stack-track > div { background: rgb(13 17 26 / 0.96); }
 .skills-stack-track > div:hover { z-index: 2; transform: scale(1.055); box-shadow: 0 16px 36px rgb(59 130 246 / 0.2); border-color: rgb(59 130 246 / 0.7); }
-@media (max-width: 639px) { .skills-stack-track > div { width: min(84vw, 372px); } }
+@media (max-width: 639px) {
+  .skills-stack-box { border-radius: 1rem; padding: .5rem 0; }
+  .skills-stack-train { gap: .65rem; padding: .25rem 0 .5rem; }
+  .skills-stack-track { gap: .75rem; padding: .5rem .75rem; }
+  .skills-stack-track > div { width: min(78vw, 320px); min-height: 170px; padding: 1rem; }
+  .skills-stack-track > div:hover { transform: none; }
+  .skills-stack-divider { gap: .5rem; padding: 0 .75rem; }
+  .skills-stack-divider span { padding: .3rem .65rem; font-size: .75rem; }
+}
 
 /* Interactive project cards, detail dialog, and screenshot viewer. */
 .project-filter { border: 1px solid rgb(148 163 184 / .2); border-radius: 9999px; background: rgb(248 250 252); color: rgb(71 85 105); padding: .45rem .9rem; font-size: .8rem; transition: background 180ms ease,color 180ms ease; }
@@ -209,7 +223,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .skills-train { animation: none; }
-  .skills-stack-track { animation: none; }
+  .skills-stack-train:not(.motion-enabled) .skills-stack-track { animation: none; transform: none; }
+  .skills-stack-train:not(.motion-enabled) .skills-stack-lane { overflow-x: auto; mask-image: none; -webkit-mask-image: none; }
+  .skills-stack-train:not(.motion-enabled) .skills-stack-copy { display: none; }
   .skills-stack-track > div { transition: none; }
   .skills-stack-box { transition: none; }
   .scroll-reveal, .scroll-reveal.is-visible { opacity: 1; transform: none; transition: none; }

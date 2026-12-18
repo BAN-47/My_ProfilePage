@@ -1640,6 +1640,27 @@
 .about-story-footer span {
   color: #06b6d4;
   font: 600 .8rem ui-monospace, monospace;
+  min-width: 0;
+}
+.about-story-footer a {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  text-align: center;
+}
+@media (max-width: 420px) {
+  .about-story-card {
+    padding: 1.25rem;
+  }
+  .about-story-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .about-story-footer a {
+    display: block;
+    padding: .65rem 1rem;
+  }
 }
 .about-stat-card {
   min-height: 132px;
@@ -1918,8 +1939,33 @@
   border-color: rgb(59 130 246 / 0.7);
 }
 @media (max-width: 639px) {
+  .skills-stack-box {
+    border-radius: 1rem;
+    padding: .5rem 0;
+  }
+  .skills-stack-train {
+    gap: .65rem;
+    padding: .25rem 0 .5rem;
+  }
+  .skills-stack-track {
+    gap: .75rem;
+    padding: .5rem .75rem;
+  }
   .skills-stack-track > div {
-    width: min(84vw, 372px);
+    width: min(78vw, 320px);
+    min-height: 170px;
+    padding: 1rem;
+  }
+  .skills-stack-track > div:hover {
+    transform: none;
+  }
+  .skills-stack-divider {
+    gap: .5rem;
+    padding: 0 .75rem;
+  }
+  .skills-stack-divider span {
+    padding: .3rem .65rem;
+    font-size: .75rem;
   }
 }
 .project-filter {
@@ -2325,8 +2371,17 @@
   .skills-train {
     animation: none;
   }
-  .skills-stack-track {
+  .skills-stack-train:not(.motion-enabled) .skills-stack-track {
     animation: none;
+    transform: none;
+  }
+  .skills-stack-train:not(.motion-enabled) .skills-stack-lane {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+  .skills-stack-train:not(.motion-enabled) .skills-stack-copy {
+    display: none;
   }
   .skills-stack-track > div {
     transition: none;

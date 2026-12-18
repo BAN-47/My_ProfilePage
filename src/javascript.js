@@ -50,6 +50,7 @@ function initializePage() {
     [...track.children].forEach(card => {
       const clone = card.cloneNode(true);
       clone.setAttribute('aria-hidden', 'true');
+      clone.classList.add('skills-stack-copy');
       track.appendChild(clone);
     });
   });
@@ -106,7 +107,7 @@ function initProjectGallery() {
       shots: [
         { src: './images/projects/skedyul-mobile-1.jpg', caption: 'Faculty schedule companion view — replace with your screenshot' },
         { src: './images/projects/skedyul-mobile-2.jpg', caption: 'Mobile schedule details — replace with your screenshot' }
-      ], demo: '', repo: 'https://github.com/BAN-47/Skedyul-Mobile-App', apk: './downloads/application-c0def9ce-5cb1-4c41-894b-af59aeb69914.apk'
+      ], demo: '', repo: 'https://github.com/BAN-47/Skedyul-Mobile-App', apk: './downloads/skedyul-mobile.apk'
     },
 
     'portfolio-site': {
@@ -211,14 +212,19 @@ function initSkillsTrainToggle() {
   const label = document.getElementById('skills-train-toggle-label');
   const icon = document.getElementById('skills-train-toggle-icon');
   if (!button || !train) return;
-  button.addEventListener('click', () => {
-    const paused = train.classList.toggle('is-paused');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const setPaused = (paused) => {
+    train.classList.toggle('is-paused', paused);
+    train.classList.toggle('motion-enabled', !paused);
     button.setAttribute('aria-pressed', String(paused));
     label.textContent = paused ? 'Resume Train' : 'Pause Train';
     icon.innerHTML = paused
       ? '<circle cx="10" cy="10" r="7"/><path d="m8.5 6.8 4.2 3.2-4.2 3.2z" fill="currentColor" stroke="none"/>'
       : '<circle cx="10" cy="10" r="7"/><path d="M8 7v6m4-6v6" stroke-linecap="round"/>';
-  });
+  };
+  setPaused(reducedMotion.matches);
+  button.addEventListener('click', () => setPaused(!train.classList.contains('is-paused')));
+  reducedMotion.addEventListener('change', event => setPaused(event.matches));
 }
 
 function initAboutTabs() {
