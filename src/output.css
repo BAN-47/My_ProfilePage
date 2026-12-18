@@ -2136,22 +2136,32 @@
 }
 .gallery-arrow,.image-modal-arrow {
   position: absolute;
-  z-index: 1;
+  z-index: 2;
   top: 50%;
+  display: grid;
+  place-items: center;
   transform: translateY(-50%);
   width: 2.5rem;
   height: 2.5rem;
-  border: 1px solid rgb(148 163 184 / .3);
+  padding: 0 0 .12em;
+  border: 1px solid rgb(148 163 184 / .4);
   border-radius: 9999px;
-  background: rgb(15 23 42 / .88);
+  background: rgb(15 23 42 / .94);
   color: white;
-  font-size: 1.8rem;
+  font-size: 1.65rem;
+  line-height: 1;
+  box-shadow: 0 4px 14px rgb(0 0 0 / .28);
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.gallery-arrow:hover,.image-modal-arrow:hover {
+  background: #2563eb;
+  border-color: #60a5fa;
 }
 #gallery-prev {
-  left: .7rem;
+  left: 1rem;
 }
 #gallery-next {
-  right: .7rem;
+  right: 1rem;
 }
 .gallery-caption {
   display: flex;

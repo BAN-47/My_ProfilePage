@@ -102,7 +102,7 @@ function initProjectGallery() {
       shots: [
         { src: './images/projects/skedyul-web-1.jpg', caption: 'Faculty schedule board — replace with your screenshot' },
         { src: './images/projects/skedyul-web-2.jpg', caption: 'Schedule management view — replace with your screenshot' }
-      ], demo: '', repo: 'https://github.com/BAN-47?tab=repositories', apk: ''
+      ], demo: 'https://skedyul-production-jblkxy.laravel.cloud/', repo: 'https://github.com/BAN-47?tab=repositories', apk: ''
     },
     'obeso-clinic': {
       role: 'Full-Stack Developer', title: 'Obeso Medical Clinic Management System', date: '2025–2026', category: 'Full-Stack',
